@@ -19,7 +19,7 @@ module Rack
       ERROR_MESSAGE = <<~HEREDOC
         Request rejected by CSRF protection.
 
-        Send the request as #{JSON_CONTENT_TYPE}, or add any of these headers: #{APOLLO_CUSTOM_PREFLIGHT_HEADERS.join(', ').tr('_', '-')}.
+        Set the "Content-Type" header to #{JSON_CONTENT_TYPE}, or add any of these headers: #{APOLLO_CUSTOM_PREFLIGHT_HEADERS.join(', ').tr('_', '-')}.
       HEREDOC
 
       def initialize(
