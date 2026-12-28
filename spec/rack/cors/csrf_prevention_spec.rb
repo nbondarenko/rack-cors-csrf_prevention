@@ -63,7 +63,7 @@ RSpec.describe Rack::Cors::CsrfPrevention do
           expect(@response).to eq([<<~HEREDOC])
             Request rejected by CSRF protection.
 
-            Send the request as application/json, or add any of these headers: X-APOLLO-OPERATION-NAME, APOLLO-REQUIRE-PREFLIGHT.
+            Set the "Content-Type" header to application/json, or add any of these headers: X-APOLLO-OPERATION-NAME, APOLLO-REQUIRE-PREFLIGHT.
           HEREDOC
         end
 
@@ -119,7 +119,7 @@ RSpec.describe Rack::Cors::CsrfPrevention do
           expect(@response).to eq([<<~HEREDOC])
             Request rejected by CSRF protection.
 
-            Send the request as application/json, or add any of these headers: X-APOLLO-OPERATION-NAME, APOLLO-REQUIRE-PREFLIGHT.
+            Set the "Content-Type" header to application/json, or add any of these headers: X-APOLLO-OPERATION-NAME, APOLLO-REQUIRE-PREFLIGHT.
           HEREDOC
         end
 
