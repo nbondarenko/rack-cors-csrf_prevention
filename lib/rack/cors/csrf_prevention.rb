@@ -43,7 +43,7 @@ module Rack
         return @app.call(env) unless protected_path?(request.path)
 
         if csrf_safe?(request)
-          logger(env).debug { "CSRF check passed: preflighted request" }
+          logger(env).debug { "CSRF check passed: JSON content type or accepted header present" }
 
           @app.call(env)
         else
